@@ -1,10 +1,11 @@
 # Marcos Elías Gómez Osorio · Research
 
-Independent research from Barranquilla, Colombia, on data quality in machine learning and climate data.
+Independent research from Barranquilla, Colombia, on climate data, machine learning and public security in Colombia.
 Each repository holds one paper with its PDF, LaTeX source, code, processed data and results.
 
 | Paper | Field | Repository | DOI |
 |---|---|---|---|
+| **Treguas entre bandas y homicidios en tres ciudades de Colombia** (in Spanish): Buenaventura, Quibdó and Barranquilla against 31 municipalities | Public security | [colombia-gang-truces-homicide](https://github.com/marcosgo-research/colombia-gang-truces-homicide) | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25248325.svg)](https://doi.org/10.5281/zenodo.25248325) |
 | **Do rain days lost at weather stations dry out gridded precipitation?** A test on CHIRPS, GPCC and CPC Unified | Climate data | [lost-rain-gridded-products](https://github.com/marcosgo-research/lost-rain-gridded-products) | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25220557.svg)](https://doi.org/10.5281/zenodo.25220557) |
 | **Leak Rate Is Not Inflation**: a full-corpus audit of train/test leakage in 306 Hugging Face text-classification datasets | Machine learning | [hf-dataset-leakage-audit](https://github.com/marcosgo-research/hf-dataset-leakage-audit) | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25078669.svg)](https://doi.org/10.5281/zenodo.25078669) |
 | **Rain days that GSOD and GHCN-Daily record as zero**: prevalence, validation against independent gauges, and the role of BUFR-encoded SYNOP reports | Climate data | [gsod-missing-rain-days](https://github.com/marcosgo-research/gsod-missing-rain-days) | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25078665.svg)](https://doi.org/10.5281/zenodo.25078665) |
